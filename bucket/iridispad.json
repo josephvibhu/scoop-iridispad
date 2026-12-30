@@ -1,0 +1,29 @@
+﻿{
+    "version": "1.5.2",
+    "description": "Scan-QR zero-install mobile gamepad (Xbox 360 / PS4) + Windows 11 PS4 Bluetooth HID binder, calibrated lightbar sync & 1-click wireless Power Off.",
+    "homepage": "https://josephvibhu.github.io/iridispad/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/josephvibhu/iridispad/releases/download/v1.5.2/IridisPad-Portable-win-x64.zip",
+            "hash": "7fa3bad3782138f842d6f967833c69f2c50b4bf0f4f3f0a697fcc1affaea8420"
+        }
+    },
+    "bin": "IridisPad.exe",
+    "shortcuts": [
+        [
+            "IridisPad.exe",
+            "IridisPad"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/josephvibhu/iridispad"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/josephvibhu/iridispad/releases/download/v$version/IridisPad-Portable-win-x64.zip"
+            }
+        }
+    }
+}
